@@ -1,6 +1,6 @@
 cask "fanfan" do
-  version "2.4.0"
-  sha256 "63ea3ce311d49e443cde12892d71c399a1639e5a9986efdf53164e8f30b79b7e"
+  version "3.0.0"
+  sha256 "0834c83720978553a8ad4592fecaaeb9f1dd24d4ad8ebd5a255efdb8820178be"
 
   url "https://github.com/hoobnn/fanfan/releases/download/v#{version}/fanfan-#{version}-macOS.dmg"
   name "FanFan"
