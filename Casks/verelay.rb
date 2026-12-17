@@ -2,7 +2,8 @@ cask "verelay" do
   version "1.3.0"
   sha256 "0add5b65e9533f59b2b24ef9144944d77b5c56bf3f339957566080c2005a8ca4"
 
-  url "https://github.com/hoobnn/verelay/releases/download/v#{version}/Verelay-#{version}-macOS.dmg"
+  tag = version.to_s == "1.3.0" ? "1.3.0" : "v#{version}"
+  url "https://github.com/hoobnn/verelay/releases/download/#{tag}/Verelay-#{version}-macOS.dmg"
   name "Verelay"
   desc "Live transcription and translation for app audio and microphone"
   homepage "https://github.com/hoobnn/verelay"
