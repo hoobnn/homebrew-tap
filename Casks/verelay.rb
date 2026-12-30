@@ -1,6 +1,6 @@
 cask "verelay" do
-  version "1.4.0"
-  sha256 "10d920b07e575c6d2a56edfbefa8e9d758c0458f7bdca5f50cab4e2d27618680"
+  version "1.4.1"
+  sha256 "74324c55f2aa22872801c78573610a54bd610361d763560689f9b6f70455422e"
 
   tag = version.to_s == "1.3.0" ? "1.3.0" : "v#{version}"
   url "https://github.com/hoobnn/verelay/releases/download/#{tag}/Verelay-#{version}-macOS.dmg"
